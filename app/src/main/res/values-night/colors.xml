@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF17191D</color>
+    <color name="surface">#FF242830</color>
+    <color name="surface_raised">#FF2C313A</color>
+    <color name="title_bar">#FF20242B</color>
+    <color name="border">#FF3A414C</color>
+    <color name="text_primary">#FFF1F3F5</color>
+    <color name="text_secondary">#FFB0B7C1</color>
+    <color name="accent">#FF69AFED</color>
+    <color name="status_connected">#FF45C97A</color>
+    <color name="status_waiting">#FFE3A12F</color>
+    <color name="status_stopped">#FF9299A3</color>
+    <color name="status_error">#FFEF7777</color>
+</resources>
