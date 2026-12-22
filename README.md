@@ -15,6 +15,7 @@ Android application that turns an Android phone into a wireless microphone for M
 
 - Windows, macOS or Linux with Android Studio or the Android command-line build tools.
 - JDK 17 or newer supported by the configured Android Gradle Plugin.
+- Android 8.0 (API 26) or newer.
 - Android SDK Platform 37.
 - Gradle Wrapper included in this repository (Gradle 9.7.1).
 - The shared `neoui` and `flags` modules from [SHARED-APP](https://github.com/rokkystudio/SHARED-APP).
